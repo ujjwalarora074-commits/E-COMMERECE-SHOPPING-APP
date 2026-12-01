@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ShopEase – a responsive e-commerce shopping app UI for Men, Women, Boys and Girls fashion.">
+  <title>ShopEase – Online Fashion Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar">🚚 Free delivery on orders above ₹999 &nbsp;|&nbsp; 🔁 Easy 7-day returns</div>
+
+  <!-- FR-02, FR-03, FR-14: sticky navigation, hamburger, search, cart -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a href="#/" class="logo" aria-label="ShopEase home">Shop<span>Ease</span></a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#/" data-nav="home">Home</a>
+        <div class="dropdown" id="dropdown">
+          <button class="dropdown-toggle" id="dropToggle" aria-haspopup="true" aria-expanded="false" data-nav="category">
+            Categories <span class="caret">▾</span>
+          </button>
+          <div class="dropdown-menu">
+            <a href="#/category/men">Men</a>
+            <a href="#/category/women">Women</a>
+            <a href="#/category/boys">Boys</a>
+            <a href="#/category/girls">Girls</a>
+          </div>
+        </div>
+        <a href="#/cart" data-nav="cart" class="nav-cart-link">Cart</a>
+      </nav>
+
+      <form class="search" id="searchForm" role="search" autocomplete="off">
+        <input type="search" id="searchInput" placeholder="Search for t-shirts, jeans, dresses…" aria-label="Search products">
+        <button type="submit" aria-label="Search">🔍</button>
+      </form>
+
+      <a href="#/cart" class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-label">Cart</span>
+        <span class="badge" id="cartBadge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Single-page content area (rendered by js/app.js) -->
+  <main id="app" tabindex="-1"></main>
+
+  <!-- FR-05: footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#/" class="logo logo-light">Shop<span>Ease</span></a>
+        <p>A modern fashion storefront demo built with HTML, CSS and vanilla JavaScript.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="#/category/men">Men</a>
+        <a href="#/category/women">Women</a>
+        <a href="#/category/boys">Boys</a>
+        <a href="#/category/girls">Girls</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#/cart">My Cart</a>
+        <a href="#/" data-toast="Shipping: free above ₹999, otherwise ₹59.">Shipping Info</a>
+        <a href="#/" data-toast="Returns: easy 7-day returns (demo).">Returns</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>support@shopease.demo</p>
+        <p>Mon–Sat, 9am – 6pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 ShopEase · UI/UX Project · All rights reserved</div>
+  </footer>
+
+  <div id="toasts" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
